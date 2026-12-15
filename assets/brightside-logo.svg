@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" role="img" aria-labelledby="title description">
+  <title id="title">Brightside</title>
+  <desc id="description">Brightside wordmark with a golden sunburst, deep indigo lettering and soft lilac detail.</desc>
+  <g transform="translate(17 17)">
+    <circle cx="68" cy="68" r="57" fill="#414b78"/>
+    <circle cx="68" cy="68" r="42" fill="#f7f4ed"/>
+    <circle cx="68" cy="68" r="28" fill="#d7d4e8"/>
+    <circle cx="68" cy="68" r="15" fill="#f0c65b"/>
+    <path d="M68 0v14m0 108v14M0 68h14m108 0h14M20 20l10 10m76 76 10 10m0-96-10 10m-76 76-10 10" fill="none" stroke="#d97768" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="168" y="113" fill="#292e50" font-family="Georgia,serif" font-size="79" font-weight="600" letter-spacing="-2">brightside</text>
+  <path d="M692 43l7 17 17 7-17 7-7 17-7-17-17-7 17-7z" fill="#f0c65b"/>
+</svg>
