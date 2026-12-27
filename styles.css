@@ -18,3 +18,13 @@
 .shop-section .text-link{font-size:9px}
 @media(max-width:900px){.shop-section .collection-grid{max-width:700px;grid-template-columns:repeat(2,minmax(0,1fr))}.shop-section .collection-art{height:auto}}
 @media(max-width:650px){.shop-section .collection-grid{max-width:380px;grid-template-columns:1fr;gap:17px}.shop-section .collection-art{height:auto;aspect-ratio:4/3}.shop-section .collection-body{padding:18px}.shop-section .collection-body h3{font-size:25px}}
+
+
+/* Three-collection umbrella storefront */
+@media(min-width:901px){
+  .shop-section .collection-grid{max-width:1080px;grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media(min-width:651px) and (max-width:900px){
+  .shop-section .collection-grid{max-width:760px;grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+.kitchen-card .collection-art img{object-fit:contain;background:#eeeaf3;padding:12px;}
