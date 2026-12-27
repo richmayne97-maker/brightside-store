@@ -28,3 +28,6 @@
   .shop-section .collection-grid{max-width:760px;grid-template-columns:repeat(2,minmax(0,1fr));}
 }
 .kitchen-card .collection-art img{object-fit:contain;background:#eeeaf3;padding:12px;}
+
+/* Display the supplied Kitchen banner cleanly within its storefront card */
+.kitchen-card .collection-art img{object-fit:contain;background:var(--paper);padding:0;}
